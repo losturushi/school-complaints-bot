@@ -1,0 +1,9 @@
+aiogram>=3.4,<4.0
+SQLAlchemy[asyncio]>=2.0.25,<3.0
+aiosqlite>=0.19,<1.0
+pydantic>=2.6,<3.0
+pydantic-settings>=2.2,<3.0
+qrcode[pil]>=7.4,<8.0
+matplotlib>=3.8,<4.0
+Pillow>=10.0,<11.0
+

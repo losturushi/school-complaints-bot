@@ -1,0 +1,23 @@
+# Секреты — НИКОГДА не коммитить
+.env
+
+# База данных (создаётся автоматически при запуске)
+*.db
+*.sqlite
+*.sqlite3
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
